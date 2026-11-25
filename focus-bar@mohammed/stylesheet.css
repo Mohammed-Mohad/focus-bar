@@ -1,0 +1,53 @@
+/* Catppuccin Mocha: base #1e1e2e, mantle #181825, surface0 #313244, surface1 #45475a,
+   subtext #a6adc8, overlay #6c7086, red #f38ba8, green #a6e3a1, yellow #f9e2af */
+
+/* Bar + pill colour by state */
+.focus-bar-focus { color: #f38ba8; }
+.focus-bar-break { color: #a6e3a1; }
+.focus-bar-paused { color: #f9e2af; }
+
+/* Timer menu hero */
+.focus-bar-hero { padding: 12px 8px 8px; }
+.focus-bar-time { font-size: 26px; font-weight: bold; font-feature-settings: "tnum"; }
+.focus-bar-sub { font-size: 10px; font-weight: bold; color: #a6adc8; letter-spacing: 1px; }
+.focus-bar-task { color: #a6adc8; padding: 8px 0 10px; }
+.focus-bar-buttons { spacing: 14px; }
+
+.focus-bar-ibtn {
+  width: 38px; height: 38px; border-radius: 99px;
+  background-color: #313244; color: #cdd6f4;
+}
+.focus-bar-ibtn:hover, .focus-bar-ibtn:focus { background-color: #45475a; }
+.focus-bar-pri { width: 46px; height: 46px; color: #181825; }
+.focus-bar-pri-focus { background-color: #f38ba8; }
+.focus-bar-pri-focus:hover, .focus-bar-pri-focus:focus { background-color: #f5a3bb; }
+.focus-bar-pri-paused { background-color: #f9e2af; }
+.focus-bar-pri-paused:hover, .focus-bar-pri-paused:focus { background-color: #fbe9c3; }
+
+/* Today log */
+.focus-bar-head { font-size: 10px; font-weight: bold; color: #6c7086; letter-spacing: 1px; }
+.focus-bar-muted { color: #a6adc8; }
+.focus-bar-weekbar { color: #f38ba8; font-size: 9px; padding: 0 10px; }
+
+/* Tasks menu */
+.focus-bar-entry { border-radius: 8px; padding: 6px 10px; }
+.focus-bar-check {
+  width: 14px; height: 14px; border-radius: 99px;
+  border: 2px solid #45475a; margin-right: 10px;
+}
+.focus-bar-check:hover, .focus-bar-check:focus { border-color: #a6e3a1; background-color: rgba(166, 227, 161, 0.3); }
+.focus-bar-now { background-color: rgba(243, 139, 168, 0.13); border-left: 3px solid #f38ba8; }
+.focus-bar-badge {
+  font-size: 9px; font-weight: bold; padding: 1px 7px; border-radius: 99px;
+  background-color: #f38ba8; color: #181825;
+}
+
+/* On-screen pill */
+.focus-bar-osd {
+  background-color: rgba(30, 30, 46, 0.85);
+  border-radius: 99px;
+  padding: 8px 18px;
+  font-size: 1.4em;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}

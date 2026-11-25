@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.focus-bar" path="/org/gnome/shell/extensions/focus-bar/">
+    <key name="toggle-timer" type="as">
+      <default><![CDATA[['<Super><Alt>p']]]></default>
+      <summary>Start, pause or resume the focus timer</summary>
+    </key>
+  </schema>
+</schemalist>

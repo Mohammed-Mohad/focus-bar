@@ -1,0 +1,8 @@
+{
+  "uuid": "focus-bar@mohammed",
+  "name": "Focus Bar",
+  "description": "Pomodoro timer, task list and today's focus log in the top bar.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.focus-bar",
+  "url": ""
+}
